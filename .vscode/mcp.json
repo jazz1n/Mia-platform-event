@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "ai-foundry-demo-01a1ef50-1d45-7492-b944-f55e37d4d429": {
+      "url": "https://demo.ai-foundry.cloud.mia-platform.eu/foundry/mcp",
+      "type": "http",
+      "headers": {
+        "x-mia-acl-context": "{ \"organization\": \"mia-platform\", \"tenant\": \"01a1ef50-1d45-7492-b944-f55e37d4d429\" }"
+      }
+    }
+  }
+}
